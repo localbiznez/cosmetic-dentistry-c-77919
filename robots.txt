@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://localbiznez.github.io/cosmetic-dentistry-c-77919/sitemap.xml
